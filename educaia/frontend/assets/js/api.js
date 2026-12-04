@@ -26,14 +26,25 @@ const Api = (() => {
     } catch (e) {
       throw new ApiError("Não foi possível ligar ao servidor. Verifica a ligação à internet e tenta novamente.", 0);
     }
+
     let data = null;
-    try { data = await res.json(); } catch (e) {}
+    let jsonOk = false;
+    try { data = await res.json(); jsonOk = true; } catch (e) {}
+
     if (!res.ok) {
       if (res.status === 401 && path !== "/api/entrar") {
         setToken(null);                       // sessão inválida/expirada: volta à entrada (sem laço se já lá estiver)
         if (!/(^|\/)(index\.html)?$/.test(window.location.pathname)) window.location.href = "index.html";
       }
       throw new ApiError(mensagem(data, res.status), res.status, data && data.detail);
+    }
+
+    if (!jsonOk) {
+      throw new ApiError(
+        "O servidor respondeu com um formato inesperado (HTML em vez de JSON). " +
+        "Verifica se a API está a ser chamada no endereço correto (config.js → API_BASE).",
+        res.status
+      );
     }
     return data;
   }
