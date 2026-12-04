@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>EducaIA — Painel inicial</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script src="assets/js/tailwind-config.js"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700&amp;family=Schibsted+Grotesk:wght@600;700&amp;family=Source+Code+Pro:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <link href="assets/css/app.css" rel="stylesheet">
+</head>
+<body class="bg-light-background text-light-on-background font-body antialiased">
+<main id="content" class="flex-1 w-full max-w-5xl mx-auto px-gutter-md sm:px-gutter-lg py-gutter-lg flex flex-col gap-gutter-lg">
+<section class="bg-light-surface border border-light-outline-variant rounded-md p-gutter-lg shadow-sm flex flex-col gap-gutter-md">
+  <div class="flex flex-col gap-gutter-xs">
+    <h1 class="font-headline text-headline-lg text-light-primary">Bem-vindo ao teu espaço de orientação</h1>
+    <p class="font-body text-body-lg text-light-on-surface-variant max-w-prose text-pretty">O EducaIA analisa o teu desempenho académico, os teus interesses e as competências que identificas em ti para sugerir cursos que podem combinar com o teu perfil.</p>
+  </div>
+  <div class="flex flex-wrap items-center gap-gutter-md pt-gutter-xs">
+    <a href="questionario.html" id="continue-profile-btn" class="inline-flex items-center justify-center gap-gutter-sm px-5 py-2.5 rounded bg-light-primary text-light-on-primary font-label text-label-lg hover:bg-light-tertiary transition-colors duration-state-change"><span id="continue-label">Continuar a construir o meu perfil</span><span class="material-symbols-outlined text-title-lg" aria-hidden="true">arrow_forward</span></a>
+    <button id="view-recs-btn" type="button" disabled title="Conclui as notas e o questionário vocacional para desbloquear as recomendações" class="inline-flex items-center justify-center gap-gutter-sm px-5 py-2.5 rounded bg-light-surface-container border border-light-outline-variant text-light-on-surface-variant font-label text-label-lg cursor-not-allowed"><span class="material-symbols-outlined text-title-lg" aria-hidden="true">lock</span><span>Ver recomendações</span></button>
+  </div>
+  <p id="recs-condition-note" class="font-body text-label-md text-light-on-surface-variant"></p>
+</section>
+<section class="bg-light-surface border border-light-outline-variant rounded-md p-gutter-lg shadow-sm flex flex-col gap-gutter-md">
+  <div class="flex flex-wrap items-center justify-between gap-gutter-sm">
+    <div><h2 class="font-headline text-title-lg text-light-on-surface">Progresso do preenchimento do perfil</h2>
+      <p id="progress-summary-text" class="font-body text-body-md text-light-on-surface-variant">A carregar…</p></div>
+    <span id="card-progress-pct" class="font-mono text-headline-md text-light-secondary tabular-nums">0%</span>
+  </div>
+  <div class="w-full h-3 rounded-full bg-light-surface-container-high overflow-hidden"><div id="card-progress-bar" class="h-full bg-light-secondary rounded-full transition-all duration-surface-enter" style="width:0%"></div></div>
+</section>
+<section class="grid grid-cols-1 md:grid-cols-3 gap-gutter-lg items-stretch">
+<article class="bg-light-surface border border-light-outline-variant rounded-md p-gutter-lg shadow-sm flex flex-col gap-gutter-md justify-between h-full">
+  <div class="flex flex-col gap-gutter-sm">
+    <div class="flex items-center justify-between gap-gutter-sm">
+      <span class="w-10 h-10 rounded bg-primary-95 text-light-primary flex items-center justify-center" aria-hidden="true"><span class="material-symbols-outlined text-title-lg" aria-hidden="true">school</span></span>
+      <span id="acad-badge" class="inline-flex items-center px-2.5 py-0.5 rounded-full bg-light-surface-container text-light-on-surface-variant font-label text-label-md">A carregar…</span>
+    </div>
+    <h3 class="font-headline text-title-lg text-light-on-surface">Desempenho académico</h3>
+    <p id="acad-desc" class="font-body text-body-md text-light-on-surface-variant"></p>
+  </div>
+  <a href="desempenho.html" class="font-label text-label-lg text-light-tertiary hover:text-light-primary inline-flex items-center gap-gutter-xs"><span id="acad-link-label">Rever notas</span><span class="material-symbols-outlined text-body-lg" aria-hidden="true">chevron_right</span></a>
+</article>
+<article class="bg-light-surface border border-light-outline-variant rounded-md p-gutter-lg shadow-sm flex flex-col gap-gutter-md justify-between h-full">
+  <div class="flex flex-col gap-gutter-sm">
+    <div class="flex items-center justify-between gap-gutter-sm">
+      <span class="w-10 h-10 rounded bg-secondary-95 text-light-secondary flex items-center justify-center" aria-hidden="true"><span class="material-symbols-outlined text-title-lg" aria-hidden="true">interests</span></span>
+      <span id="int-badge" class="inline-flex items-center px-2.5 py-0.5 rounded-full bg-light-surface-container text-light-on-surface-variant font-label text-label-md">A carregar…</span>
+    </div>
+    <h3 class="font-headline text-title-lg text-light-on-surface">Interesses pessoais</h3>
+    <p id="int-desc" class="font-body text-body-md text-light-on-surface-variant"></p>
+  </div>
+  <a href="questionario.html" class="font-label text-label-lg text-light-tertiary hover:text-light-primary inline-flex items-center gap-gutter-xs"><span id="int-link-label">Responder questionário</span><span class="material-symbols-outlined text-body-lg" aria-hidden="true">chevron_right</span></a>
+</article>
+<article class="bg-light-surface border border-light-outline-variant rounded-md p-gutter-lg shadow-sm flex flex-col gap-gutter-md justify-between h-full">
+  <div class="flex flex-col gap-gutter-sm">
+    <div class="flex items-center justify-between gap-gutter-sm">
+      <span class="w-10 h-10 rounded bg-tertiary-95 text-light-tertiary flex items-center justify-center" aria-hidden="true"><span class="material-symbols-outlined text-title-lg" aria-hidden="true">psychology</span></span>
+      <span id="comp-badge" class="inline-flex items-center px-2.5 py-0.5 rounded-full bg-light-surface-container text-light-on-surface-variant font-label text-label-md">A carregar…</span>
+    </div>
+    <h3 class="font-headline text-title-lg text-light-on-surface">Competências</h3>
+    <p id="comp-desc" class="font-body text-body-md text-light-on-surface-variant"></p>
+  </div>
+  <a href="questionario.html" class="font-label text-label-lg text-light-tertiary hover:text-light-primary inline-flex items-center gap-gutter-xs"><span id="comp-link-label">Avaliar competências</span><span class="material-symbols-outlined text-body-lg" aria-hidden="true">chevron_right</span></a>
+</article>
+</section>
+</main>
+<script src="assets/js/config.js"></script>
+<script src="assets/js/api.js"></script>
+<script src="assets/js/ui.js"></script>
+<script src="assets/js/layout.js"></script>
+<script src="assets/js/pages/painel.js"></script>
+</body>
+</html>

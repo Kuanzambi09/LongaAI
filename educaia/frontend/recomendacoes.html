@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>EducaIA — Recomendações</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script src="assets/js/tailwind-config.js"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700&amp;family=Schibsted+Grotesk:wght@600;700&amp;family=Source+Code+Pro:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <link href="assets/css/app.css" rel="stylesheet">
+</head>
+<body class="bg-light-background text-light-on-background font-body antialiased">
+<main id="content" class="flex-1 w-full max-w-5xl mx-auto px-gutter-md sm:px-gutter-lg py-gutter-lg flex flex-col gap-gutter-lg">
+<header class="flex flex-col gap-gutter-xs">
+  <h1 class="font-headline text-headline-lg text-light-primary">Os cursos mais compatíveis com o teu perfil</h1>
+  <p class="font-body text-body-md text-light-on-surface-variant max-w-prose">Cinco sugestões ordenadas pela compatibilidade com o teu perfil. A compatibilidade e a elegibilidade formal são avaliadas em separado.</p>
+</header>
+<div id="avisos" class="flex flex-col gap-gutter-sm"></div>
+<section id="lista" class="flex flex-col gap-gutter-md" aria-label="Lista dos cinco cursos recomendados"><div class="font-body text-body-md text-light-on-surface-variant" role="status">A calcular recomendações…</div></section>
+<div id="extras" class="hidden flex flex-col gap-gutter-lg">
+  <details class="bg-light-surface border border-light-outline-variant rounded-md p-gutter-lg shadow-sm flex flex-col gap-gutter-md"><summary class="cursor-pointer font-headline text-title-md text-light-on-surface">Como o agente chegou a estes resultados</summary>
+    <ol id="trace-lista" class="list-decimal pl-5 pt-gutter-sm flex flex-col gap-gutter-xs font-body text-body-md text-light-on-surface"></ol></details>
+  <section class="bg-light-surface border border-light-outline-variant rounded-md p-gutter-lg shadow-sm flex flex-col gap-gutter-md" aria-labelledby="fb-titulo">
+    <h2 id="fb-titulo" class="font-headline text-title-lg text-light-on-surface">Ajuda-nos a melhorar</h2>
+    <form id="feedback-form" class="flex flex-col gap-gutter-md">
+      <div class="grid grid-cols-1 sm:grid-cols-2 gap-gutter-md">
+        <label class="flex flex-col gap-gutter-xs"><span class="font-label text-label-md text-light-on-surface">As sugestões foram úteis? (1 = nada, 5 = muito)</span>
+          <select name="utilidade" required class="px-3 py-2 rounded bg-light-surface border border-light-outline-variant font-body text-body-md"><option value="" disabled selected>Escolhe</option><option>1</option><option>2</option><option>3</option><option>4</option><option>5</option></select></label>
+        <label class="flex flex-col gap-gutter-xs"><span class="font-label text-label-md text-light-on-surface">A explicação foi clara? (1 = nada, 5 = muito)</span>
+          <select name="clareza" required class="px-3 py-2 rounded bg-light-surface border border-light-outline-variant font-body text-body-md"><option value="" disabled selected>Escolhe</option><option>1</option><option>2</option><option>3</option><option>4</option><option>5</option></select></label>
+      </div>
+      <label class="flex flex-col gap-gutter-xs"><span class="font-label text-label-md text-light-on-surface">Comentário (opcional)</span>
+        <textarea name="comentario" rows="3" maxlength="500" class="px-3 py-2 rounded bg-light-surface border border-light-outline-variant font-body text-body-md" placeholder="O que funcionou, o que falhou ou o que mudarias?"></textarea></label>
+      <div><button type="submit" class="inline-flex items-center justify-center gap-gutter-sm px-5 py-2.5 rounded bg-light-primary text-light-on-primary font-label text-label-lg hover:bg-light-tertiary transition-colors duration-state-change cursor-pointer">Enviar opinião</button></div>
+      <div id="feedback-msg"></div>
+    </form>
+  </section>
+</div>
+</main>
+<script src="assets/js/config.js"></script>
+<script src="assets/js/api.js"></script>
+<script src="assets/js/ui.js"></script>
+<script src="assets/js/layout.js"></script>
+<script src="assets/js/pages/recomendacoes.js"></script>
+</body>
+</html>

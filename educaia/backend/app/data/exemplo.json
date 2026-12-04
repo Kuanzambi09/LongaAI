@@ -1,0 +1,48 @@
+{
+ "notas": [
+  {
+   "disciplina": "Matemática",
+   "valor": 17
+  },
+  {
+   "disciplina": "Física",
+   "valor": 16
+  },
+  {
+   "disciplina": "Informática",
+   "valor": 18
+  },
+  {
+   "disciplina": "Língua Portuguesa",
+   "valor": 15
+  },
+  {
+   "disciplina": "Química",
+   "valor": 14
+  },
+  {
+   "disciplina": "Biologia",
+   "valor": 13
+  },
+  {
+   "disciplina": "Língua Inglesa",
+   "valor": 15
+  }
+ ],
+ "respostas": {
+  "I01": 5,
+  "I02": 2,
+  "I03": 4,
+  "I04": 4,
+  "I05": 4,
+  "I06": 3,
+  "I07": 2,
+  "I08": 3,
+  "C01": 5,
+  "C02": 5,
+  "C03": 4,
+  "C04": 4,
+  "C05": 4,
+  "C06": 5
+ }
+}

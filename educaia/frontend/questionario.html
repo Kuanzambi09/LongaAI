@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>EducaIA — Questionário vocacional</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script src="assets/js/tailwind-config.js"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700&amp;family=Schibsted+Grotesk:wght@600;700&amp;family=Source+Code+Pro:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <link href="assets/css/app.css" rel="stylesheet">
+</head>
+<body class="bg-light-background text-light-on-background font-body antialiased">
+<main id="content" class="flex-1 w-full max-w-3xl mx-auto px-gutter-md sm:px-gutter-lg py-gutter-lg flex flex-col gap-gutter-lg">
+<header class="flex flex-col gap-gutter-xs">
+  <h1 class="font-headline text-headline-lg text-light-primary">Questionário de interesses e competências</h1>
+  <p class="font-body text-body-md text-light-on-surface-variant">Responde de acordo com o que sentes no teu dia-a-dia. Este questionário apoia a construção do teu perfil e não é um teste psicológico. As respostas ficam guardadas a cada passo.</p>
+</header>
+<div id="demo-note" class="hidden bg-tertiary-95 border border-light-outline-variant rounded-md p-gutter-md flex items-start gap-gutter-sm text-light-on-tertiary-container"><span class="material-symbols-outlined text-title-lg shrink-0" aria-hidden="true">info</span><span class="font-body text-body-md">Respostas de exemplo da conta de demonstração — altera-as à vontade antes de continuar.</span></div>
+<section class="bg-light-surface border border-light-outline-variant rounded-md p-gutter-md flex flex-col gap-gutter-sm">
+  <div class="flex items-center justify-between gap-gutter-sm">
+    <span id="q-dimension" class="font-label text-label-md text-light-secondary">A carregar…</span>
+    <span id="q-counter" class="font-mono text-label-md text-light-on-surface-variant tabular-nums"></span>
+  </div>
+  <div class="w-full h-2.5 rounded-full bg-light-surface-container-high overflow-hidden"><div id="q-progress-bar" class="h-full bg-light-secondary rounded-full transition-all duration-surface-enter" style="width:0%"></div></div>
+</section>
+<section class="bg-light-surface border border-light-outline-variant rounded-md p-gutter-lg sm:p-gutter-xl shadow-sm flex flex-col gap-gutter-lg">
+  <h2 id="q-text" class="font-headline text-headline-md text-light-on-surface text-balance"></h2>
+  <div id="q-options" class="grid grid-cols-1 gap-gutter-sm" role="radiogroup" aria-labelledby="q-text"></div>
+  <p id="q-hint" role="alert" class="hidden font-body text-label-md text-light-error">Escolhe uma opção para continuar.</p>
+  <div class="flex items-center justify-between gap-gutter-md pt-gutter-md border-t border-light-surface-container-high">
+    <button id="prev-btn" type="button" disabled class="inline-flex items-center gap-gutter-xs px-4 py-2.5 rounded bg-light-surface-container-low border border-light-outline-variant text-light-on-surface-variant font-label text-label-lg cursor-not-allowed"><span class="material-symbols-outlined text-title-lg" aria-hidden="true">arrow_back</span><span>Anterior</span></button>
+    <button id="next-btn" type="button" class="inline-flex items-center gap-gutter-xs px-5 py-2.5 rounded bg-light-primary text-light-on-primary font-label text-label-lg hover:bg-light-tertiary cursor-pointer transition-colors duration-state-change"><span id="next-btn-label">Continuar</span><span class="material-symbols-outlined text-title-lg" aria-hidden="true">arrow_forward</span></button>
+  </div>
+</section>
+</main>
+<script src="assets/js/config.js"></script>
+<script src="assets/js/api.js"></script>
+<script src="assets/js/ui.js"></script>
+<script src="assets/js/layout.js"></script>
+<script src="assets/js/pages/questionario.js"></script>
+</body>
+</html>

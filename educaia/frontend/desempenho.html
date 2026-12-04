@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>EducaIA — Meu desempenho</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script src="assets/js/tailwind-config.js"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700&amp;family=Schibsted+Grotesk:wght@600;700&amp;family=Source+Code+Pro:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <link href="assets/css/app.css" rel="stylesheet">
+</head>
+<body class="bg-light-background text-light-on-background font-body antialiased">
+<main id="content" class="flex-1 w-full max-w-4xl mx-auto px-gutter-md sm:px-gutter-lg py-gutter-lg flex flex-col gap-gutter-lg">
+<header class="flex flex-col gap-gutter-xs">
+  <h1 class="font-headline text-headline-lg text-light-primary">Meu desempenho académico</h1>
+  <p class="font-body text-body-lg text-light-on-surface-variant">Introduz as tuas notas numa escala de 0 a 20. Remove as disciplinas que não tens; linhas totalmente vazias são ignoradas.</p>
+</header>
+<div id="demo-note" class="hidden bg-tertiary-95 border border-light-outline-variant rounded-md p-gutter-md flex items-start gap-gutter-sm text-light-on-tertiary-container"><span class="material-symbols-outlined text-title-lg shrink-0" aria-hidden="true">info</span><span class="font-body text-body-md">Notas de exemplo da conta de demonstração — podes alterá-las à vontade.</span></div>
+<div id="save-success" role="status" class="hidden bg-success-container border border-success rounded-md p-gutter-md flex items-center gap-gutter-sm text-on-success-container"><span class="material-symbols-outlined text-title-lg shrink-0" aria-hidden="true">check_circle</span><span class="font-body text-body-md"></span></div>
+<div id="save-error" role="alert" class="hidden bg-light-error-container border border-light-error rounded-md p-gutter-md flex items-center gap-gutter-sm text-light-on-error-container"><span class="material-symbols-outlined text-title-lg shrink-0" aria-hidden="true">error</span><span class="font-body text-body-md"></span></div>
+<form id="grades-form" class="bg-light-surface border border-light-outline-variant rounded-md p-gutter-lg shadow-sm flex flex-col gap-gutter-md" novalidate>
+  <div class="flex items-center justify-between gap-gutter-md pb-gutter-sm border-b border-light-surface-container-high">
+    <h2 class="font-headline text-title-lg text-light-on-surface">Lista de disciplinas</h2>
+    <span id="subject-count" class="font-mono text-label-md text-light-on-surface-variant tabular-nums"></span>
+  </div>
+  <datalist id="sugestoes"></datalist>
+  <div id="subjects-list" class="flex flex-col gap-gutter-sm"></div>
+  <div class="flex flex-wrap items-center justify-between gap-gutter-md pt-gutter-md border-t border-light-surface-container-high">
+    <button id="add-subject-btn" type="button" class="inline-flex items-center justify-center gap-gutter-sm px-4 py-2.5 rounded bg-light-surface border border-light-outline-variant text-light-primary font-label text-label-lg hover:bg-light-surface-container-low cursor-pointer"><span class="material-symbols-outlined text-title-lg text-light-secondary" aria-hidden="true">add</span><span>Adicionar disciplina</span></button>
+    <button type="submit" class="inline-flex items-center justify-center gap-gutter-sm px-5 py-2.5 rounded bg-light-primary text-light-on-primary font-label text-label-lg hover:bg-light-tertiary transition-colors duration-state-change cursor-pointer"><span class="material-symbols-outlined text-title-lg" aria-hidden="true">save</span><span>Guardar desempenho</span></button>
+  </div>
+</form>
+</main>
+<script src="assets/js/config.js"></script>
+<script src="assets/js/api.js"></script>
+<script src="assets/js/ui.js"></script>
+<script src="assets/js/layout.js"></script>
+<script src="assets/js/pages/desempenho.js"></script>
+</body>
+</html>

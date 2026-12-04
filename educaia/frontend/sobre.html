@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>EducaIA — Sobre o projecto</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script src="assets/js/tailwind-config.js"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700&amp;family=Schibsted+Grotesk:wght@600;700&amp;family=Source+Code+Pro:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <link href="assets/css/app.css" rel="stylesheet">
+</head>
+<body class="bg-light-background text-light-on-background font-body antialiased">
+<main id="content" class="flex-1 w-full max-w-4xl mx-auto px-gutter-md sm:px-gutter-lg py-gutter-lg flex flex-col gap-gutter-lg">
+<header class="flex flex-col gap-gutter-xs"><h1 class="font-headline text-headline-lg text-light-primary">Sobre o EducaIA</h1>
+<p class="font-body text-body-lg text-light-on-surface-variant max-w-prose">Orientação académica e vocacional para estudantes do Uíge, com explicações claras e sem promessas que o sistema não pode cumprir.</p></header>
+<section class="bg-light-surface border border-light-outline-variant rounded-md p-gutter-lg shadow-sm flex flex-col gap-gutter-md"><h2 class="font-headline text-title-lg text-light-on-surface">O que faz</h2><p class="font-body text-body-md text-light-on-surface max-w-prose text-pretty">Junta as tuas notas, os teus interesses e as competências que reconheces em ti e compara-os com um catálogo de cursos. Devolve até cinco sugestões ordenadas por compatibilidade, cada uma com explicação, requisitos de acesso e limitações.</p></section>
+<section class="bg-light-surface border border-light-outline-variant rounded-md p-gutter-lg shadow-sm flex flex-col gap-gutter-md"><h2 class="font-headline text-title-lg text-light-on-surface">Como funciona o agente</h2><p class="font-body text-body-md text-light-on-surface max-w-prose text-pretty">É um agente de apoio à decisão baseado em modelo e utilidade, com regras para os requisitos. A compatibilidade é <strong class='font-mono'>P = 0,40·A + 0,35·I + 0,25·C</strong>, em que A é o desempenho nas disciplinas relevantes do curso, I o ajuste aos interesses e C o ajuste às competências. Se faltar uma dimensão, o cálculo é assinalado como parcial. A elegibilidade (elegível, não elegível ou não confirmado) é verificada em separado e nunca esconde cursos.</p><p class="font-body text-body-md text-light-on-surface max-w-prose text-pretty">Não usa aprendizagem automática: o mesmo perfil produz sempre o mesmo resultado, e cada passo pode ser verificado na página de detalhes de cada curso.</p></section>
+<section class="bg-light-surface border border-light-outline-variant rounded-md p-gutter-lg shadow-sm flex flex-col gap-gutter-md"><h2 class="font-headline text-title-lg text-light-on-surface">Modelação PEAS</h2><div class="overflow-x-auto"><table class="w-full text-left"><tbody><tr class="border-b border-light-surface-container-high"><th scope="row" class="py-2 pr-4 align-top font-label text-label-lg text-light-primary">Desempenho</th><td class="py-2 font-body text-body-md text-light-on-surface">Recomendações compreensíveis, compatibilidade e elegibilidade separadas, limitações sempre visíveis e dados do estudante protegidos.</td></tr><tr class="border-b border-light-surface-container-high"><th scope="row" class="py-2 pr-4 align-top font-label text-label-lg text-light-primary">Ambiente</th><td class="py-2 font-body text-body-md text-light-on-surface">Estudante do ensino secundário ou pré-universitário do Uíge, notas de 0 a 20, catálogo de cursos com requisitos e fontes. Parcialmente observável e com informação incompleta.</td></tr><tr class="border-b border-light-surface-container-high"><th scope="row" class="py-2 pr-4 align-top font-label text-label-lg text-light-primary">Actuadores</th><td class="py-2 font-body text-body-md text-light-on-surface">Perfil integrado, lista ordenada de cursos, estado de elegibilidade, explicação, avisos e orientações de melhoria.</td></tr><tr class="border-b border-light-surface-container-high"><th scope="row" class="py-2 pr-4 align-top font-label text-label-lg text-light-primary">Sensores</th><td class="py-2 font-body text-body-md text-light-on-surface">Notas escolares, respostas ao questionário (escala 1–5), catálogo de cursos e regras de requisitos.</td></tr></tbody></table></div></section>
+<section class="bg-light-surface border border-light-outline-variant rounded-md p-gutter-lg shadow-sm flex flex-col gap-gutter-md"><h2 class="font-headline text-title-lg text-light-on-surface">Limites e privacidade</h2><p class="font-body text-body-md text-light-on-surface max-w-prose text-pretty">O EducaIA é um sistema de apoio à decisão: não substitui professores nem orientadores e não garante admissão. Os pesos da fórmula são parâmetros de concepção do protótipo, não valores validados cientificamente. O acesso é feito por código, sem palavra-passe, e não são pedidos dados pessoais sensíveis; guardam-se apenas as notas, as respostas e um nome de exibição opcional.</p></section>
+<section class="bg-light-surface border border-light-outline-variant rounded-md p-gutter-lg shadow-sm flex flex-col gap-gutter-md"><h2 class="font-headline text-title-lg text-light-on-surface">Estado do sistema</h2><p id="estado-catalogo" class="font-body text-body-md text-light-on-surface-variant">A carregar…</p></section>
+</main>
+<script src="assets/js/config.js"></script>
+<script src="assets/js/api.js"></script>
+<script src="assets/js/ui.js"></script>
+<script src="assets/js/layout.js"></script>
+<script src="assets/js/pages/sobre.js"></script>
+</body>
+</html>

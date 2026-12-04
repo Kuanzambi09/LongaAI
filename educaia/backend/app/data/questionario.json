@@ -1,0 +1,128 @@
+{
+ "escala": [
+  {
+   "valor": 1,
+   "rotulo": "Discordo"
+  },
+  {
+   "valor": 2,
+   "rotulo": "Discordo parcialmente"
+  },
+  {
+   "valor": 3,
+   "rotulo": "Neutro"
+  },
+  {
+   "valor": 4,
+   "rotulo": "Concordo"
+  },
+  {
+   "valor": 5,
+   "rotulo": "Concordo totalmente"
+  }
+ ],
+ "rotulos_interesses": {
+  "tecnologia": "Tecnologia e computadores",
+  "saude": "Saúde e bem-estar",
+  "ciencias": "Ciências e investigação",
+  "educacao": "Educação e ensino",
+  "gestao": "Gestão e negócios",
+  "agricultura": "Agricultura e ambiente",
+  "direito": "Direito e sociedade",
+  "comunicacao": "Comunicação e criatividade"
+ },
+ "rotulos_competencias": {
+  "resolucao_problemas": "Resolução de problemas",
+  "raciocinio_logico": "Raciocínio lógico",
+  "comunicacao_equipa": "Comunicação e trabalho em equipa",
+  "criatividade": "Criatividade",
+  "organizacao_analise": "Organização e análise",
+  "atividades_praticas": "Actividades práticas"
+ },
+ "perguntas": [
+  {
+   "codigo": "I01",
+   "dimensao": "interesses",
+   "area": "tecnologia",
+   "texto": "Gosto de explorar como funcionam computadores, aplicações ou sistemas digitais."
+  },
+  {
+   "codigo": "I02",
+   "dimensao": "interesses",
+   "area": "saude",
+   "texto": "Interesso-me por temas ligados à saúde, prevenção de doenças e cuidado com as pessoas."
+  },
+  {
+   "codigo": "I03",
+   "dimensao": "interesses",
+   "area": "ciencias",
+   "texto": "Sinto curiosidade em investigar fenómenos naturais, fazer experiências e compreender causas."
+  },
+  {
+   "codigo": "I04",
+   "dimensao": "interesses",
+   "area": "educacao",
+   "texto": "Gosto de explicar conteúdos a colegas e ajudar outras pessoas a aprender."
+  },
+  {
+   "codigo": "I05",
+   "dimensao": "interesses",
+   "area": "gestao",
+   "texto": "Interesso-me por organizar projectos, gerir recursos ou planear iniciativas económicas."
+  },
+  {
+   "codigo": "I06",
+   "dimensao": "interesses",
+   "area": "agricultura",
+   "texto": "Tenho interesse por produção agrícola sustentável, solos e preservação do ambiente."
+  },
+  {
+   "codigo": "I07",
+   "dimensao": "interesses",
+   "area": "direito",
+   "texto": "Acompanho questões sociais, leis, cidadania e funcionamento das instituições."
+  },
+  {
+   "codigo": "I08",
+   "dimensao": "interesses",
+   "area": "comunicacao",
+   "texto": "Gosto de escrever, apresentar ideias ou criar conteúdos visuais e comunicativos."
+  },
+  {
+   "codigo": "C01",
+   "dimensao": "competencias",
+   "area": "resolucao_problemas",
+   "texto": "Consigo manter a calma e procurar soluções quando encontro um problema difícil."
+  },
+  {
+   "codigo": "C02",
+   "dimensao": "competencias",
+   "area": "raciocinio_logico",
+   "texto": "Tenho facilidade em seguir sequências lógicas, padrões numéricos ou argumentos estruturados."
+  },
+  {
+   "codigo": "C03",
+   "dimensao": "competencias",
+   "area": "comunicacao_equipa",
+   "texto": "Comunico as minhas ideias com clareza e colaboro bem em trabalhos de grupo."
+  },
+  {
+   "codigo": "C04",
+   "dimensao": "competencias",
+   "area": "criatividade",
+   "texto": "Costumo propor formas diferentes ou originais de realizar uma tarefa."
+  },
+  {
+   "codigo": "C05",
+   "dimensao": "competencias",
+   "area": "organizacao_analise",
+   "texto": "Organizo os meus estudos por etapas e analiso informações antes de decidir."
+  },
+  {
+   "codigo": "C06",
+   "dimensao": "competencias",
+   "area": "atividades_praticas",
+   "texto": "Aprendo melhor quando aplico a teoria em exercícios práticos ou projectos reais."
+  }
+ ]
+}

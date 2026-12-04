@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>EducaIA — Meu perfil</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script src="assets/js/tailwind-config.js"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700&amp;family=Schibsted+Grotesk:wght@600;700&amp;family=Source+Code+Pro:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <link href="assets/css/app.css" rel="stylesheet">
+</head>
+<body class="bg-light-background text-light-on-background font-body antialiased">
+<main id="content" class="flex-1 w-full max-w-5xl mx-auto px-gutter-md sm:px-gutter-lg py-gutter-lg flex flex-col gap-gutter-lg">
+<section class="bg-light-surface border border-light-outline-variant rounded-md p-gutter-lg shadow-sm flex flex-col gap-gutter-md !flex-row flex-wrap items-center justify-between">
+  <div class="flex flex-col gap-gutter-xs">
+    <div class="flex flex-wrap items-center gap-gutter-sm"><h1 class="font-headline text-headline-lg text-light-primary">Meu perfil integrado</h1><span id="perfil-badge"></span></div>
+    <p class="font-body text-body-md text-light-on-surface-variant">Resumo consolidado das tuas notas escolares, interesses pessoais e competências percebidas.</p>
+  </div>
+  <div class="flex flex-wrap items-center gap-gutter-sm">
+    <a href="desempenho.html" class="inline-flex items-center gap-gutter-xs px-4 py-2 rounded bg-light-surface border border-light-outline-variant text-light-primary font-label text-label-lg hover:bg-light-surface-container-low"><span class="material-symbols-outlined text-body-lg" aria-hidden="true">edit</span><span>Editar notas</span></a>
+    <a href="questionario.html" class="inline-flex items-center gap-gutter-xs px-4 py-2 rounded bg-light-surface border border-light-outline-variant text-light-primary font-label text-label-lg hover:bg-light-surface-container-low"><span class="material-symbols-outlined text-body-lg" aria-hidden="true">edit_note</span><span>Editar questionário</span></a>
+    <a id="btn-recs" href="recomendacoes.html" class="inline-flex items-center gap-gutter-xs px-4 py-2 rounded bg-light-primary text-light-on-primary font-label text-label-lg hover:bg-light-tertiary"><span>Ver recomendações</span><span class="material-symbols-outlined text-body-lg" aria-hidden="true">arrow_forward</span></a>
+  </div>
+</section>
+<div id="perfil-corpo" class="grid grid-cols-1 lg:grid-cols-3 gap-gutter-lg items-stretch"><div class="font-body text-body-md text-light-on-surface-variant" role="status">A carregar…</div></div>
+<p id="perfil-nota" class="font-body text-label-md text-light-on-surface-variant"></p>
+</main>
+<script src="assets/js/config.js"></script>
+<script src="assets/js/api.js"></script>
+<script src="assets/js/ui.js"></script>
+<script src="assets/js/layout.js"></script>
+<script src="assets/js/pages/perfil.js"></script>
+</body>
+</html>

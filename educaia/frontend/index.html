@@ -1,0 +1,127 @@
+<!DOCTYPE html><html lang="pt"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>EducaIA — Entrar na Plataforma</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script src="assets/js/tailwind-config.js"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700&amp;family=Schibsted+Grotesk:wght@600;700&amp;family=Source+Code+Pro:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <link href="assets/css/app.css" rel="stylesheet">
+</head>
+<body class="bg-light-background text-light-on-background font-body antialiased">
+  <div class="min-h-screen flex flex-col justify-between px-gutter-md py-gutter-xl sm:px-gutter-lg">
+
+    <!-- Cabeçalho institucional simples -->
+    <header class="w-full max-w-4xl mx-auto flex items-center justify-between gap-gutter-md">
+      <div class="flex items-center gap-gutter-sm">
+        <div class="w-10 h-10 rounded bg-light-primary text-light-on-primary flex items-center justify-center shrink-0" aria-hidden="true">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M22 10v6M2 10l10-5 10 5-10 5z"></path>
+            <path d="M6 12v5c3 3 9 3 12 0v-5"></path>
+          </svg>
+        </div>
+        <div>
+          <span class="font-headline text-title-lg text-light-primary block" data-design-text-token="title-lg">EducaIA</span>
+          <span class="font-body text-label-md text-light-on-surface-variant block" data-design-text-token="label-md">Orientação Académica e Vocacional · Uíge</span>
+        </div>
+      </div>
+      <a href="sobre.html" class="font-label text-label-lg text-light-tertiary hover:text-light-primary transition-colors duration-state-change">
+        <span data-design-text-token="label-lg">Sobre o projecto</span>
+      </a>
+    </header>
+
+    <!-- Área central de entrada -->
+    <main class="w-full max-w-4xl mx-auto my-auto py-gutter-xl grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-center">
+
+      <!-- Coluna de proposta de valor -->
+      <section class="lg:col-span-6 flex flex-col gap-gutter-md">
+        <h1 class="font-display text-display-lg-mobile lg:text-display-lg text-light-primary text-balance" data-design-text-token="display-lg">
+          Descobre caminhos que combinam contigo
+        </h1>
+        <p class="font-body text-body-lg text-light-on-surface-variant text-pretty max-w-prose" data-design-text-token="body-lg">
+          O EducaIA apoia estudantes do ensino secundário e pré-universitário do Uíge a explorar cursos superiores compatíveis com o seu desempenho escolar, interesses pessoais e competências.
+        </p>
+
+        <ul class="flex flex-col gap-gutter-sm pt-gutter-sm">
+          <li class="flex items-start gap-gutter-sm">
+            <span class="material-symbols-outlined text-title-lg text-light-secondary shrink-0" aria-hidden="true">check_circle</span>
+            <span class="font-body text-body-md text-light-on-surface" data-design-text-token="body-md">Análise integrada de notas, interesses e competências percebidas</span>
+          </li>
+          <li class="flex items-start gap-gutter-sm">
+            <span class="material-symbols-outlined text-title-lg text-light-secondary shrink-0" aria-hidden="true">check_circle</span>
+            <span class="font-body text-body-md text-light-on-surface" data-design-text-token="body-md">Até cinco recomendações transparentes com explicação clara</span>
+          </li>
+          <li class="flex items-start gap-gutter-sm">
+            <span class="material-symbols-outlined text-title-lg text-light-secondary shrink-0" aria-hidden="true">verified_user</span>
+            <span class="font-body text-body-md text-light-on-surface" data-design-text-token="body-md">Acesso simples sem palavra-passe nem recolha de dados pessoais sensíveis</span>
+          </li>
+        </ul>
+      </section>
+
+      <!-- Cartão de acesso MVP -->
+      <section class="lg:col-span-6">
+        <div data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="bg-light-surface border border-light-outline-variant rounded-md p-gutter-lg sm:p-gutter-xl shadow-sm flex flex-col gap-gutter-lg">
+          <header class="flex flex-col gap-gutter-xs">
+            <h2 class="font-headline text-headline-md text-light-on-surface" data-design-text-token="headline-md">Começar</h2>
+            <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Diz-nos como te chamas e começa já. Não precisas de código nem de palavra-passe.</p>
+          </header>
+
+          <!-- Continuar (aparece só se já existir uma sessão neste browser) -->
+          <div id="continue-box" class="hidden flex flex-col gap-gutter-sm">
+            <button id="continue-btn" type="button" class="w-full inline-flex items-center justify-center gap-gutter-sm px-5 py-3 rounded bg-light-secondary text-light-on-secondary font-label text-label-lg hover:bg-light-primary focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary transition-colors duration-state-change cursor-pointer">
+              <span id="continue-label">Continuar</span>
+              <span class="material-symbols-outlined text-title-lg" aria-hidden="true">arrow_forward</span>
+            </button>
+            <p class="font-body text-label-md text-light-on-surface-variant text-center">O teu progresso está guardado neste dispositivo.</p>
+            <div class="flex items-center gap-gutter-md"><div class="h-px flex-1 bg-light-outline-variant"></div><span class="font-label text-label-md text-light-on-surface-variant">ou começa de novo</span><div class="h-px flex-1 bg-light-outline-variant"></div></div>
+          </div>
+
+          <form id="login-form" class="flex flex-col gap-gutter-md" novalidate>
+            <label class="flex flex-col gap-gutter-xs">
+              <span class="font-label text-label-md text-light-on-surface" data-design-text-token="label-md">Como te chamas?</span>
+              <div class="relative flex items-center">
+                <span class="material-symbols-outlined text-title-lg text-light-outline absolute left-3" aria-hidden="true">person</span>
+                <input id="student-name" type="text" autocomplete="given-name" maxlength="40" placeholder="Ex.: Mateus" aria-describedby="name-hint name-error" class="w-full pl-10 pr-3.5 py-2.5 rounded bg-light-surface border border-light-outline-variant text-light-on-surface font-body text-body-lg placeholder:text-light-outline focus:border-light-primary focus:ring-1 focus:ring-light-primary">
+              </div>
+              <span id="name-hint" class="font-body text-label-md text-light-on-surface-variant" data-design-text-token="label-md">Basta o primeiro nome. Serve só para te cumprimentar.</span>
+              <span id="name-error" role="alert" class="hidden font-body text-label-md text-light-error" data-design-text-token="label-md"></span>
+            </label>
+            <button type="submit" class="w-full inline-flex items-center justify-center gap-gutter-sm px-5 py-3 rounded bg-light-primary text-light-on-primary font-label text-label-lg hover:bg-light-tertiary focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary transition-colors duration-state-change ease-state-change cursor-pointer">
+              <span data-design-text-token="label-lg">Começar</span>
+              <span class="material-symbols-outlined text-title-lg" aria-hidden="true">arrow_forward</span>
+            </button>
+          </form>
+
+          <div class="flex items-center gap-gutter-md">
+            <div class="h-px flex-1 bg-light-outline-variant"></div>
+            <span class="font-label text-label-md text-light-on-surface-variant" data-design-text-token="label-md">ou</span>
+            <div class="h-px flex-1 bg-light-outline-variant"></div>
+          </div>
+
+          <!-- COMPONENT: button-secondary -->
+          <button id="demo-btn" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" type="button" class="w-full inline-flex items-center justify-center gap-gutter-sm px-5 py-2.5 rounded bg-light-surface border border-light-outline-variant text-light-primary font-label text-label-lg hover:bg-light-surface-container-low focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary transition-colors duration-state-change ease-state-change cursor-pointer">
+            <span class="material-symbols-outlined text-title-lg text-light-secondary" aria-hidden="true">play_circle</span>
+            <span data-design-text-token="label-lg">Experimentar demonstração</span>
+          </button>
+
+          <p class="font-body text-label-md text-light-on-surface-variant text-center" data-design-text-token="label-md">
+            Sistema de apoio à decisão. As sugestões não substituem a orientação escolar nem garantem admissão.
+          </p>
+        </div>
+      </section>
+    </main>
+
+    <!-- Rodapé discreto -->
+    <footer class="w-full max-w-4xl mx-auto pt-gutter-md border-t border-light-outline-variant flex flex-wrap items-center justify-between gap-gutter-sm text-light-on-surface-variant">
+      <span class="font-body text-label-md" data-design-text-token="label-md">EducaIA · Protótipo Académico de Inteligência Artificial</span>
+      <span class="font-body text-label-md" data-design-text-token="label-md">Província do Uíge, Angola</span>
+    </footer>
+  </div>
+
+  <script src="assets/js/config.js"></script>
+  <script src="assets/js/api.js"></script>
+  <script src="assets/js/ui.js"></script>
+  <script src="assets/js/pages/entrada.js"></script>
+
+
+</body></html>

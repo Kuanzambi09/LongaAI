@@ -1,0 +1,435 @@
+[
+ {
+  "id": "informatica",
+  "nome": "Engenharia Informática",
+  "instituicao": "Universidade Kimpa Vita — Uíge",
+  "nivel": "Licenciatura",
+  "area": "Tecnologia",
+  "descricao": "Programação, sistemas e redes, com forte componente de matemática e lógica.",
+  "interesses": {
+   "tecnologia": 0.7,
+   "ciencias": 0.3
+  },
+  "competencias": {
+   "raciocinio_logico": 0.3,
+   "resolucao_problemas": 0.3,
+   "atividades_praticas": 0.2,
+   "organizacao_analise": 0.2
+  },
+  "disciplinas": {
+   "Matemática": 0.35,
+   "Informática": 0.25,
+   "Física": 0.2,
+   "Língua Inglesa": 0.1,
+   "Língua Portuguesa": 0.1
+  },
+  "requisitos": [
+   {
+    "disciplina": "Matemática",
+    "nota_min": 12,
+    "obrigatorio": true
+   },
+   {
+    "disciplina": "Física",
+    "nota_min": 10,
+    "obrigatorio": true
+   }
+  ],
+  "fonte": "Exemplo demonstrativo — requisitos a confirmar com a instituição",
+  "verificado_em": null,
+  "demonstrativo": true
+ },
+ {
+  "id": "gestao",
+  "nome": "Gestão e Informática Aplicada",
+  "instituicao": "Instituto Superior Politécnico do Uíge",
+  "nivel": "Licenciatura",
+  "area": "Gestão e Tecnologia",
+  "descricao": "Organização de projectos e recursos com apoio de ferramentas digitais.",
+  "interesses": {
+   "gestao": 0.6,
+   "tecnologia": 0.4
+  },
+  "competencias": {
+   "organizacao_analise": 0.35,
+   "comunicacao_equipa": 0.25,
+   "resolucao_problemas": 0.2,
+   "raciocinio_logico": 0.2
+  },
+  "disciplinas": {
+   "Matemática": 0.3,
+   "Língua Portuguesa": 0.25,
+   "Informática": 0.25,
+   "Língua Inglesa": 0.2
+  },
+  "requisitos": [
+   {
+    "disciplina": "Matemática",
+    "nota_min": 10,
+    "obrigatorio": true
+   },
+   {
+    "disciplina": "Língua Portuguesa",
+    "nota_min": 10,
+    "obrigatorio": true
+   }
+  ],
+  "fonte": "Exemplo demonstrativo — requisitos a confirmar com a instituição",
+  "verificado_em": null,
+  "demonstrativo": true
+ },
+ {
+  "id": "agronomia",
+  "nome": "Engenharia Agronómica",
+  "instituicao": "Universidade Kimpa Vita — Uíge",
+  "nivel": "Licenciatura",
+  "area": "Agricultura e Ambiente",
+  "descricao": "Produção agrícola, solos e gestão sustentável de recursos naturais.",
+  "interesses": {
+   "agricultura": 0.6,
+   "ciencias": 0.4
+  },
+  "competencias": {
+   "atividades_praticas": 0.35,
+   "resolucao_problemas": 0.25,
+   "organizacao_analise": 0.2,
+   "raciocinio_logico": 0.2
+  },
+  "disciplinas": {
+   "Biologia": 0.3,
+   "Química": 0.25,
+   "Matemática": 0.25,
+   "Física": 0.1,
+   "Língua Portuguesa": 0.1
+  },
+  "requisitos": [],
+  "fonte": "Exemplo demonstrativo — requisitos a confirmar com a instituição",
+  "verificado_em": null,
+  "demonstrativo": true
+ },
+ {
+  "id": "matematica",
+  "nome": "Licenciatura em Ensino de Matemática",
+  "instituicao": "Instituto Superior de Ciências da Educação do Uíge",
+  "nivel": "Licenciatura",
+  "area": "Educação",
+  "descricao": "Formação de professores de Matemática para o ensino secundário.",
+  "interesses": {
+   "educacao": 0.6,
+   "ciencias": 0.4
+  },
+  "competencias": {
+   "comunicacao_equipa": 0.3,
+   "raciocinio_logico": 0.3,
+   "organizacao_analise": 0.2,
+   "criatividade": 0.2
+  },
+  "disciplinas": {
+   "Matemática": 0.55,
+   "Física": 0.15,
+   "Língua Portuguesa": 0.3
+  },
+  "requisitos": [
+   {
+    "disciplina": "Matemática",
+    "nota_min": 12,
+    "obrigatorio": true
+   }
+  ],
+  "fonte": "Exemplo demonstrativo — requisitos a confirmar com a instituição",
+  "verificado_em": null,
+  "demonstrativo": true
+ },
+ {
+  "id": "medicina",
+  "nome": "Medicina",
+  "instituicao": "Faculdade de Medicina — referência nacional",
+  "nivel": "Licenciatura",
+  "area": "Saúde",
+  "descricao": "Formação médica com forte base em biologia e química.",
+  "interesses": {
+   "saude": 0.7,
+   "ciencias": 0.3
+  },
+  "competencias": {
+   "organizacao_analise": 0.3,
+   "resolucao_problemas": 0.25,
+   "raciocinio_logico": 0.2,
+   "comunicacao_equipa": 0.25
+  },
+  "disciplinas": {
+   "Biologia": 0.35,
+   "Química": 0.35,
+   "Matemática": 0.15,
+   "Física": 0.15
+  },
+  "requisitos": [
+   {
+    "disciplina": "Biologia",
+    "nota_min": 14,
+    "obrigatorio": true
+   },
+   {
+    "disciplina": "Química",
+    "nota_min": 14,
+    "obrigatorio": true
+   }
+  ],
+  "fonte": "Exemplo demonstrativo — requisitos a confirmar com a instituição",
+  "verificado_em": null,
+  "demonstrativo": true
+ },
+ {
+  "id": "enfermagem",
+  "nome": "Enfermagem",
+  "instituicao": "Instituição a confirmar",
+  "nivel": "Licenciatura",
+  "area": "Saúde",
+  "descricao": "Cuidados de saúde, prevenção e acompanhamento de pessoas.",
+  "interesses": {
+   "saude": 0.8,
+   "ciencias": 0.2
+  },
+  "competencias": {
+   "comunicacao_equipa": 0.35,
+   "organizacao_analise": 0.25,
+   "resolucao_problemas": 0.2,
+   "atividades_praticas": 0.2
+  },
+  "disciplinas": {
+   "Biologia": 0.4,
+   "Química": 0.25,
+   "Língua Portuguesa": 0.2,
+   "Matemática": 0.15
+  },
+  "requisitos": [
+   {
+    "disciplina": "Biologia",
+    "nota_min": 10,
+    "obrigatorio": true
+   },
+   {
+    "disciplina": "Química",
+    "nota_min": 10,
+    "obrigatorio": true
+   }
+  ],
+  "fonte": "Exemplo demonstrativo — requisitos a confirmar com a instituição",
+  "verificado_em": null,
+  "demonstrativo": true
+ },
+ {
+  "id": "direito",
+  "nome": "Direito",
+  "instituicao": "Instituição a confirmar",
+  "nivel": "Licenciatura",
+  "area": "Direito e Sociedade",
+  "descricao": "Estudo das leis, das instituições e da justiça.",
+  "interesses": {
+   "direito": 0.7,
+   "comunicacao": 0.3
+  },
+  "competencias": {
+   "comunicacao_equipa": 0.3,
+   "organizacao_analise": 0.3,
+   "raciocinio_logico": 0.2,
+   "criatividade": 0.2
+  },
+  "disciplinas": {
+   "Língua Portuguesa": 0.5,
+   "História": 0.25,
+   "Língua Inglesa": 0.15,
+   "Filosofia": 0.1
+  },
+  "requisitos": [
+   {
+    "disciplina": "Língua Portuguesa",
+    "nota_min": 12,
+    "obrigatorio": true
+   }
+  ],
+  "fonte": "Exemplo demonstrativo — requisitos a confirmar com a instituição",
+  "verificado_em": null,
+  "demonstrativo": true
+ },
+ {
+  "id": "economia",
+  "nome": "Economia",
+  "instituicao": "Instituição a confirmar",
+  "nivel": "Licenciatura",
+  "area": "Gestão e Negócios",
+  "descricao": "Análise de mercados, finanças e políticas económicas.",
+  "interesses": {
+   "gestao": 0.7,
+   "direito": 0.3
+  },
+  "competencias": {
+   "raciocinio_logico": 0.3,
+   "organizacao_analise": 0.3,
+   "resolucao_problemas": 0.2,
+   "comunicacao_equipa": 0.2
+  },
+  "disciplinas": {
+   "Matemática": 0.5,
+   "Língua Portuguesa": 0.2,
+   "Língua Inglesa": 0.15,
+   "Informática": 0.15
+  },
+  "requisitos": [
+   {
+    "disciplina": "Matemática",
+    "nota_min": 12,
+    "obrigatorio": true
+   }
+  ],
+  "fonte": "Exemplo demonstrativo — requisitos a confirmar com a instituição",
+  "verificado_em": null,
+  "demonstrativo": true
+ },
+ {
+  "id": "civil",
+  "nome": "Engenharia Civil",
+  "instituicao": "Instituição a confirmar",
+  "nivel": "Licenciatura",
+  "area": "Engenharia",
+  "descricao": "Projecto e construção de edifícios, estradas e infra-estruturas.",
+  "interesses": {
+   "ciencias": 0.5,
+   "tecnologia": 0.3,
+   "gestao": 0.2
+  },
+  "competencias": {
+   "raciocinio_logico": 0.3,
+   "resolucao_problemas": 0.3,
+   "atividades_praticas": 0.3,
+   "organizacao_analise": 0.1
+  },
+  "disciplinas": {
+   "Matemática": 0.4,
+   "Física": 0.4,
+   "Química": 0.1,
+   "Língua Portuguesa": 0.1
+  },
+  "requisitos": [
+   {
+    "disciplina": "Matemática",
+    "nota_min": 12,
+    "obrigatorio": true
+   },
+   {
+    "disciplina": "Física",
+    "nota_min": 12,
+    "obrigatorio": true
+   }
+  ],
+  "fonte": "Exemplo demonstrativo — requisitos a confirmar com a instituição",
+  "verificado_em": null,
+  "demonstrativo": true
+ },
+ {
+  "id": "comunicacao",
+  "nome": "Comunicação Social",
+  "instituicao": "Instituição a confirmar",
+  "nivel": "Licenciatura",
+  "area": "Comunicação e Criatividade",
+  "descricao": "Jornalismo, produção de conteúdos e comunicação institucional.",
+  "interesses": {
+   "comunicacao": 0.8,
+   "direito": 0.2
+  },
+  "competencias": {
+   "comunicacao_equipa": 0.35,
+   "criatividade": 0.35,
+   "organizacao_analise": 0.15,
+   "atividades_praticas": 0.15
+  },
+  "disciplinas": {
+   "Língua Portuguesa": 0.55,
+   "Língua Inglesa": 0.25,
+   "Informática": 0.1,
+   "História": 0.1
+  },
+  "requisitos": [
+   {
+    "disciplina": "Língua Portuguesa",
+    "nota_min": 12,
+    "obrigatorio": true
+   }
+  ],
+  "fonte": "Exemplo demonstrativo — requisitos a confirmar com a instituição",
+  "verificado_em": null,
+  "demonstrativo": true
+ },
+ {
+  "id": "educacao",
+  "nome": "Ciências da Educação",
+  "instituicao": "Instituição a confirmar",
+  "nivel": "Licenciatura",
+  "area": "Educação",
+  "descricao": "Ensino, pedagogia e apoio à aprendizagem.",
+  "interesses": {
+   "educacao": 0.7,
+   "comunicacao": 0.3
+  },
+  "competencias": {
+   "comunicacao_equipa": 0.4,
+   "organizacao_analise": 0.3,
+   "criatividade": 0.3
+  },
+  "disciplinas": {
+   "Língua Portuguesa": 0.5,
+   "Língua Inglesa": 0.2,
+   "Matemática": 0.15,
+   "História": 0.15
+  },
+  "requisitos": [
+   {
+    "disciplina": "Língua Portuguesa",
+    "nota_min": 10,
+    "obrigatorio": true
+   }
+  ],
+  "fonte": "Exemplo demonstrativo — requisitos a confirmar com a instituição",
+  "verificado_em": null,
+  "demonstrativo": true
+ },
+ {
+  "id": "ambiente",
+  "nome": "Engenharia do Ambiente",
+  "instituicao": "Instituição a confirmar",
+  "nivel": "Licenciatura",
+  "area": "Agricultura e Ambiente",
+  "descricao": "Gestão ambiental, recursos hídricos e sustentabilidade.",
+  "interesses": {
+   "agricultura": 0.6,
+   "ciencias": 0.4
+  },
+  "competencias": {
+   "atividades_praticas": 0.3,
+   "resolucao_problemas": 0.3,
+   "raciocinio_logico": 0.2,
+   "organizacao_analise": 0.2
+  },
+  "disciplinas": {
+   "Biologia": 0.3,
+   "Química": 0.3,
+   "Matemática": 0.25,
+   "Física": 0.15
+  },
+  "requisitos": [
+   {
+    "disciplina": "Matemática",
+    "nota_min": 10,
+    "obrigatorio": true
+   },
+   {
+    "disciplina": "Biologia",
+    "nota_min": 10,
+    "obrigatorio": true
+   }
+  ],
+  "fonte": "Exemplo demonstrativo — requisitos a confirmar com a instituição",
+  "verificado_em": null,
+  "demonstrativo": true
+ }
+]
