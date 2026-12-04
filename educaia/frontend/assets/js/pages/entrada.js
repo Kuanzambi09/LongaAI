@@ -14,6 +14,9 @@
     limparErro(); ocupado(true);
     try {
       const r = await pedido();
+      if (!r || typeof r.token !== "string") {
+        throw new Error("Resposta inválida do servidor. Verifica se a API está no endereço correto.");
+      }
       Api.setToken(r.token);
       window.location.href = "painel.html";
     } catch (e) { mostrarErro(e.message); ocupado(false); }
